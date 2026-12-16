@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ediiidev/ediiidev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Ediliani Kumquel 👋
+**Full Stack Developer** · PostgreSQL · ExpressJS  · React · NodeJS · TypeScript
 
-Here are some ideas to get you started:
+[![Portfolio](https://ediiidev.github.io)](#)
+[![LinkedIn](https://www.linkedin.com/in/ediliani-kumquel/)](#)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## Sobre mí
+- 🛠️ Construyendo apps web rápidas y mantenibles.
+- 🌱 Explorando arquitectura full stack y herramientas de desarrollo.
+- 💬 Pregúntame sobre JavaScript, TypeScript, React o APIs.
+
+## Stack principal
+`React` `Node.js` `Express` `PostgreSQL` `Git` `TypeScript`
+
+## Proyectos destacados
+- **[YoguMarket](#)** — Aplicación web para la administración de pedidos de una empresa de ventas de Yogures
+
